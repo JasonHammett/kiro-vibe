@@ -1,0 +1,28 @@
+
+P1:
+
+Build a simple e-commerce website with three web pages, including 
+1. Home page with product list of 20 sample products (use emoji to simulate product pictures)
+2. Product page with product description, price, quantity, add-to-cart button, and sample user reviews
+3. Shopping Cart page with product to be purchased list, total cost, and action buttons such as quantity update and item delete
+
+The web application should be based on 3-tier architecture, including 
+- React based frontend for rendering UI
+- Node.js based backend with application logics like add and remove items in shopping cart
+- SQL based database to store products and shopping cart items
+
+
+P2: 
+
+Start the application
+
+
+Troubleshooting:
+
+Home page doesn't show any product
+Shopping Cart's item removal function is not working
+The application is not starting properly.
+
+
+p3:
+Stop the application
