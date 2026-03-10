@@ -1,0 +1,4 @@
+Workshop :: https://catalog.us-east-1.prod.workshops.aws/workshops/6dadb5d0-3464-49fb-88c1-6be5fb53500e/en-US
+
+GitHub Kiro Best Practices :: https://github.com/awsdataarchitect/kiro-best-practices
+GitHub Kiro Best Practices :: Steering :: https://github.com/awsdataarchitect/kiro-best-practices/tree/main/.kiro/steering
