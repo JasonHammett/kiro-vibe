@@ -1,0 +1,8 @@
+
+Create Hook - Kiro Create (Update my documentation)
+- Change from File Saved to Manual Sync
+
+Links - Sample Hooks
+Kiro Best Practics :: https://github.com/awsdataarchitect/kiro-best-practices
+Kiro BP Sample Hook :: Scan on dependency change :: https://github.com/awsdataarchitect/kiro-best-practices/blob/main/.kiro/hooks/security-scan-on-dependency-change.kiro.hook
+Kiro BP Sample Hook :: Translation :: https://github.com/awsdataarchitect/kiro-best-practices/blob/main/.kiro/hooks/translation-update.kiro.hook

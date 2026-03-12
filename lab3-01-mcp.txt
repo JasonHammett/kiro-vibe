@@ -1,0 +1,52 @@
+
+uv --version
+
+Windows:
+powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+macOS/Linux:
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+pip:
+pip install uv
+
+
+
+Sample Strands MCP - Mannually Add 
+
+
+{
+  "mcpServers": {
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"],
+      "env": {},
+      "disabled": true,
+      "autoApprove": []
+    },
+    "strands-agents": {
+      "command": "uvx",
+      "args": ["strands-agents-mcp-server"],
+      "env": {
+        "FASTMCP_LOG_LEVEL": "INFO"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "search_docs",
+        "fetch_doc"
+      ]
+    }
+  }
+}
+
+
+Prompt:
+
+How to create a simple agent with Strands Agents?
+
+
+Links for MCP :
+AWS MCP Servers on GitHub :: https://github.com/awslabs/mcp
+AWS OPenSource MCP Servers for AWS :: https://awslabs.github.io/mcp/
+GitHub MCP Server on GitHub :: https://github.com/github/github-mcp-server
+MCP for Atrlassian on GitHub :: https://github.com/sooperset/mcp-atlassian

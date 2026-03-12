@@ -1,0 +1,21 @@
+
+uv --version
+
+Windows:
+powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+macOS/Linux:
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+pip:
+pip install uv
+
+
+What are the steps to create a simple agent with Strands Agents?
+
+
+Links:
+Kiro on GithUb: https://github.com/kirodotdev
+Kiro Powers on GitHub: https://github.com/kirodotdev/powers
+Kiro Powers Documentation :: https://kiro.dev/docs/powers/
+Kiro Powers Create Docs :: https://kiro.dev/docs/powers/create/

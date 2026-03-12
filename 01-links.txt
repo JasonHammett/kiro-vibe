@@ -5,3 +5,26 @@ GitHub Kiro Best Practices :: Steering :: https://github.com/awsdataarchitect/ki
 
 Other Lab2:
 Common Steering Strategies :: https://kiro.dev/docs/steering/#common-steering-file-strategies
+
+
+Lab3 - MCP and Powers 
+
+Links for MCP :
+AWS MCP Servers on GitHub :: https://github.com/awslabs/mcp
+AWS OPenSource MCP Servers for AWS :: https://awslabs.github.io/mcp/
+GitHub MCP Server on GitHub :: https://github.com/github/github-mcp-server
+MCP for Atrlassian on GitHub :: https://github.com/sooperset/mcp-atlassian
+
+Kiro / Kiro Power Links:
+Kiro on GithUb: https://github.com/kirodotdev
+Kiro Powers on GitHub: https://github.com/kirodotdev/powers
+Kiro Powers Documentation :: https://kiro.dev/docs/powers/
+Kiro Powers Create Docs :: https://kiro.dev/docs/powers/create/
+
+Lab
+
+
+Links - Sample Hooks
+Kiro Best Practics :: https://github.com/awsdataarchitect/kiro-best-practices
+Kiro BP Sample Hook :: Scan on dependency change :: https://github.com/awsdataarchitect/kiro-best-practices/blob/main/.kiro/hooks/security-scan-on-dependency-change.kiro.hook
+Kiro BP Sample Hook :: Translation :: https://github.com/awsdataarchitect/kiro-best-practices/blob/main/.kiro/hooks/translation-update.kiro.hook
